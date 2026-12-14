@@ -73,7 +73,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:13.3
+    image: grafana/grafana:13.4
     container_name: nethealth-grafana
     depends_on:
       mimir:
